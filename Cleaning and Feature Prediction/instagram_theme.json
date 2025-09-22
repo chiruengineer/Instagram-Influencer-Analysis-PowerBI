@@ -1,0 +1,75 @@
+{
+  "name": "Instagram Pro Theme",
+  "dataColors": [
+    "#DD2A7B", "#8134AF", "#F58529", "#515BD4", "#FFDC80", "#999999"
+  ],
+  "background": "#000000",
+  "foreground": "#FFFFFF",
+  "tableAccent": "#DD2A7B",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "fontColor": "#FFFFFF",
+            "background": "transparent",
+            "alignment": "center"
+          }
+        ],
+        "labels": [
+          {
+            "color": "#E0E0E0"
+          }
+        ],
+        "categoryLabels": [
+          {
+            "color": "#FFFFFF"
+          }
+        ],
+        "background": [
+          {
+            "solid": {
+              "color": "#00000000"
+            }
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "title": [
+          {
+            "fontColor": "#DD2A7B"
+          }
+        ],
+        "labels": [
+          {
+            "color": "#FFFFFF"
+          }
+        ]
+      }
+    },
+    "slicer": {
+      "*": {
+        "title": [
+          {
+            "fontColor": "#FFFFFF"
+          }
+        ],
+        "header": [
+          {
+            "show": true,
+            "fontColor": "#FFFFFF"
+          }
+        ],
+        "background": [
+          {
+            "solid": {
+              "color": "#1A1A1A"
+            }
+          }
+        ]
+      }
+    }
+  }
+}
